@@ -1,0 +1,19 @@
+# Local validation, audit and handoff files (never publish)
+/evidence/
+/.agent-handoff/
+/tmp/
+/.tools/
+**/node_modules/
+**/target/
+**/dist/
+**/gen/
+**/.cache/
+*.log
+*.db
+*.db-*
+*.sqlite*
+*.bak
+*.zip
+*.exe
+.env
+.env.*
